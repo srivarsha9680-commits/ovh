@@ -1,0 +1,20 @@
+{
+    "name": "ovh-invoice-server",
+    "version": "1.0.0",
+    "main": "src/app.js",
+    "scripts": {
+        "start": "node src/app.js",
+        "dev": "node src/app.js",
+        "test": "node test.js"
+    },
+    "dependencies": {
+        "cookie-parser": "^1.4.7",
+        "cors": "^2.8.6",
+        "csurf": "^1.11.0",
+        "dotenv": "^16.4.1",
+        "express": "^4.21.0",
+        "express-rate-limit": "^8.5.2",
+        "helmet": "^8.2.0",
+        "pg": "^8.11.0"
+    }
+}
